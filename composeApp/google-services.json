@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "397147005895",
+    "project_id": "dssapp-d5621",
+    "storage_bucket": "dssapp-d5621.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:397147005895:android:8b18cd2bdb83f1af82afe2",
+        "android_client_info": {
+          "package_name": "id.petersam.dss"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDErw6GA8I0hk5LlX9oaLglW34mw6Tx53o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
